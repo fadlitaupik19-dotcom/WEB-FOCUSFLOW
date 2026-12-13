@@ -4,5 +4,9 @@
     "installCommand": "npm install",
     "buildCommand": "npm run build",
     "outputDirectory": "public",
-    "rewrites": [{ "source": "/(.*)", "destination": "/frontend/index.html" }]
+    "rewrites": [
+        { "source": "/", "destination": "/frontend/index.html" },
+        { "source": "/frontend", "destination": "/frontend/index.html" },
+        { "source": "/frontend/", "destination": "/frontend/index.html" }
+    ]
 }
