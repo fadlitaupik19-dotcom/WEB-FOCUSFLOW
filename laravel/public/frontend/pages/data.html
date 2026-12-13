@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="FocusFlow — ekspor laporan dan data, serta backup dan restore datamu.">
+  <title>Data &amp; Backup - FocusFlow</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563eb'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+<svg class="icon-sprite" aria-hidden="true" focusable="false"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol><symbol id="i-tasks" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol><symbol id="i-notes" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M12 20V10M18 20V4M6 20v-4"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol><symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></symbol></svg>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div><h2>FocusFlow</h2><small>Tetap Fokus. Jadi Produktif.</small></div></div>
+      <nav>
+        <a href="../index.html"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg> Dasbor</a>
+        <a href="tasks.html"><svg class="icon" aria-hidden="true"><use href="#i-tasks"/></svg> Tugas Saya</a>
+        <a href="schedule.html"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg> Jadwal</a>
+        <a href="notes.html"><svg class="icon" aria-hidden="true"><use href="#i-notes"/></svg> Catatan &amp; Brain Dump</a>
+        <a href="focus.html"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Mode Fokus</a>
+        <a href="progress.html"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg> Progres</a>
+        <a href="calendar.html"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg> Kalender</a>
+        <a href="report.html"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg> Laporan Mingguan</a>
+        <a href="settings.html"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg> Tampilan</a>
+        <a href="profile.html"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Profil</a>
+        <a href="notifications.html"><svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg> Notifikasi <span class="notif-badge" data-notif-badge hidden>0</span></a>
+        <a class="active" href="data.html"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Data &amp; Backup</a>
+        <a href="../login.html" data-logout>🚪 Keluar</a>
+      </nav>
+      <div class="sidebar-tip"><strong id="tipTitle">Pelan-pelan saja 🌱</strong><p id="tipText">Tak harus menyelesaikan semuanya sekaligus.</p></div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <main class="main">
+      <header class="topbar"><div class="topbar-left"><button type="button" class="sidebar-toggle" id="sidebarToggle" aria-controls="sidebar" aria-expanded="true" aria-label="Buka/tutup menu navigasi"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg> Menu</button><span>Data &amp; Backup</span></div><a href="../index.html">← Dasbor</a></header>
+      <section class="page-intro"><h1>Data &amp; Backup 💾</h1><p>Unduh laporan dan datamu, lalu amankan dengan backup berkala.</p></section>
+
+      <section class="card">
+        <h2>Export Data</h2>
+        <p class="muted-text">Pilih jenis data dan rentang tanggal. Bila tanggal dikosongkan, yang diekspor adalah 30 hari terakhir. Data yang diunduh hanya milik akunmu.</p>
+        <form id="exportForm" class="data-form">
+          <label for="exportType">Jenis ekspor
+            <select id="exportType">
+              <option value="report" selected>Laporan Produktivitas (PDF)</option>
+              <option value="tasks">Data Tugas (Excel)</option>
+              <option value="schedules">Data Jadwal (Excel)</option>
+              <option value="both">Tugas + Jadwal (Excel)</option>
+            </select>
+          </label>
+          <label for="exportStart">Tanggal mulai
+            <input id="exportStart" type="date">
+          </label>
+          <label for="exportEnd">Tanggal akhir
+            <input id="exportEnd" type="date">
+          </label>
+          <button class="button" type="submit">Unduh berkas</button>
+        </form>
+        <p id="exportMessage" class="message" role="status"></p>
+      </section>
+
+      <section class="card" id="backupCard">
+        <h2>Backup &amp; Restore</h2>
+        <p class="muted-text">Backup berisi tugas, jadwal, catatan, dan riwayat fokus milik akunmu dalam satu berkas JSON. Restore akan <strong>menggantikan</strong> data saat ini dengan isi berkas —data lama yang tidak ada di berkas akan ikut terhapus.</p>
+        <div class="filter-row backup-actions">
+          <button class="button" id="downloadBackupBtn" type="button">Unduh backup (JSON)</button>
+        </div>
+        <form id="restoreForm" class="restore-form">
+          <label for="restoreFileInput">Pilih berkas backup (.json, maksimal 5 MB)
+            <input id="restoreFileInput" type="file" accept=".json,application/json">
+          </label>
+          <div><button class="button button-light" type="submit">Restore backup</button></div>
+          <p id="backupMessage" class="message" role="status"></p>
+        </form>
+      </section>
+      <footer>Data diekspor langsung dari akunmu (database).</footer>
+    </main>
+  </div>
+  <script src="../js/auth-guard.js"></script><script src="../js/sidebar.js"></script><script src="../js/reminder.js"></script>
+  <script src="../js/data.js"></script>
+</body>
+</html>

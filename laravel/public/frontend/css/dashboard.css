@@ -1,0 +1,4 @@
+/* Gaya halaman dasbor */
+.welcome { min-height: 152px; }
+.dashboard-grid .card { min-height: 192px; }
+.quick-card p { color: var(--muted, #64748b); }

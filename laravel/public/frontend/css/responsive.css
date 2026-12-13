@@ -1,0 +1,113 @@
+@media (max-width: 1024px) {
+  :root { --sidebar-width: 224px; }
+  .main { padding: 26px 24px 20px; }
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100dvh;
+    width: min(var(--sidebar-width), 84vw);
+    transform: translateX(-105%);
+    z-index: 1001;
+    padding: 24px 16px calc(18px + env(safe-area-inset-bottom));
+  }
+  body.sidebar-open .sidebar {
+    transform: translateX(0);
+    box-shadow: 24px 0 60px rgba(15, 40, 80, .35);
+  }
+  body.sidebar-closed .sidebar { margin-left: 0; }
+  body.sidebar-open .sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 40, 80, .45);
+    z-index: 1000;
+  }
+  .main { padding: 22px 20px calc(20px + env(safe-area-inset-bottom)); }
+  .dashboard-grid { grid-template-columns: 1fr; }
+  .input-grid { grid-template-columns: 1fr 1fr; }
+  .input-grid.form-wide { grid-template-columns: 1fr 1fr; }
+  .input-grid .button { grid-column: span 2; }
+}
+
+/* ---------- Handphone ---------- */
+@media (max-width: 620px) {
+  .sidebar { width: min(300px, 88vw); padding: 20px 16px calc(20px + env(safe-area-inset-bottom)); }
+  .brand { padding: 2px 4px 18px; }
+  .sidebar nav a { font-size: 15px; padding: 13px 14px; min-height: 48px; }
+  .main { padding: 18px 16px calc(20px + env(safe-area-inset-bottom)); }
+  .welcome { padding: 22px; }
+  .welcome h1, .page-intro h1 { font-size: 25px; }
+  .welcome-art { display: none; }
+  .stats { grid-template-columns: 1fr; }
+  .input-grid { grid-template-columns: 1fr; }
+  .input-grid.form-wide { grid-template-columns: 1fr; }
+  .input-grid .button { grid-column: auto; }
+  .notes-grid { grid-template-columns: 1fr; }
+  .timer { font-size: 56px; }
+  .timer-buttons .button { flex: 1 1 30%; min-width: 0; }
+  .topbar { margin-bottom: 18px; }
+  .card { padding: 18px; }
+  .focus-emoji { display: none; }
+
+  /* Target sentuh besar & anti-zoom otomatis iOS */
+  input, select, textarea { font-size: 16px; }
+  .button { min-height: 44px; }
+  .delete-button { min-width: 44px; min-height: 44px; display: grid; place-items: center; font-size: 20px; }
+  .task-item input[type="checkbox"] { width: 22px; height: 22px; }
+  .swatch { width: 44px; height: 44px; }
+  .wallpaper-options { display: grid; grid-template-columns: 1fr 1fr; }
+  .wallpaper-option { width: auto; }
+  .font-options .button { flex: 1; }
+  .appearance-upload .button { flex: 1; text-align: center; }
+  .streak-info strong { font-size: 20px; }
+}
+
+/* ---------- Handphone kecil ---------- */
+@media (max-width: 400px) {
+  .topbar-left > span { display: none; }
+  .timer { font-size: 48px; }
+  .wallpaper-thumb { height: 52px; }
+  .welcome h1, .page-intro h1 { font-size: 23px; }
+}
+
+/* ---------- Fitur baru: filter, kalender, laporan ---------- */
+@media (max-width: 850px) {
+  .filter-controls { grid-template-columns: 1fr 1fr; }
+  .filter-controls .button { grid-column: 1 / -1; }
+  .calendar-controls { grid-template-columns: 1fr 1fr; }
+  .calendar-grid { gap: 6px; }
+  .calendar-day { min-height: 86px; padding: 6px; }
+  .calendar-chip { font-size: 11px; }
+  .calendar-week { grid-template-columns: repeat(7, minmax(130px, 1fr)); overflow-x: auto; padding-bottom: 6px; }
+}
+
+@media (max-width: 620px) {
+  .filter-controls { grid-template-columns: 1fr; }
+  .filter-controls .button { grid-column: auto; }
+  .calendar-controls { grid-template-columns: 1fr; }
+  .calendar-title { font-size: 19px; }
+  .calendar-day { min-height: 68px; }
+  .calendar-day-number { width: 23px; height: 23px; font-size: 13px; }
+  .calendar-chip { font-size: 10.5px; padding: 2px 5px; border-left-width: 3px; }
+  .calendar-week { grid-template-columns: 1fr; overflow-x: visible; }
+  .calendar-week-day { min-height: 0; }
+  .reminder-toasts { left: 16px; right: 16px; width: auto; }
+  .report-chart { gap: 7px; height: 170px; }
+  .report-bar-label { font-size: 12px; }
+  .profile-header { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 850px) {
+  .profile-grid { grid-template-columns: 1fr; }
+  .data-form { grid-template-columns: 1fr 1fr; }
+  .data-form .button { grid-column: 1 / -1; }
+}
+
+@media (max-width: 620px) {
+  .data-form { grid-template-columns: 1fr; }
+  .data-form .button { grid-column: auto; }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="FocusFlow — kelola tugas, jadwal, catatan, dan sesi fokus dalam satu ruang kerja yang tenang.">
+  <title>FocusFlow - Dasbor</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563eb'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme.js"></script>/ . 
+</head>
+<body>
+<svg class="icon-sprite" aria-hidden="true" focusable="false"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol><symbol id="i-tasks" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol><symbol id="i-notes" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M12 20V10M18 20V4M6 20v-4"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol><symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></symbol></symbol></svg>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div><h2>FocusFlow</h2><small>Tetap Fokus. Jadi Produktif.</small></div></div>
+      <nav>
+        <a class="active" href="index.html"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg> Dasbor</a>
+        <a href="pages/tasks.html"><svg class="icon" aria-hidden="true"><use href="#i-tasks"/></svg> Tugas Saya</a>
+        <a href="pages/schedule.html"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg> Jadwal</a>
+        <a href="pages/notes.html"><svg class="icon" aria-hidden="true"><use href="#i-notes"/></svg> Catatan &amp; Brain Dump</a>
+        <a href="pages/focus.html"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Mode Fokus</a>
+        <a href="pages/progress.html"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg> Progres</a>
+        <a href="pages/calendar.html"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg> Kalender</a>
+        <a href="pages/report.html"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg> Laporan Mingguan</a>
+        <a href="pages/profile.html"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Profil</a>
+        <a href="pages/notifications.html"><svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg> Notifikasi <span class="notif-badge" data-notif-badge hidden>0</span></a>
+        <a href="pages/data.html"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Data &amp; Backup</a>
+        <a href="pages/settings.html"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg> Tampilan</a>
+        <a href="login.html" data-logout>🚪 Keluar</a>
+      </nav>
+      <div class="sidebar-tip"><strong id="tipTitle">Pelan-pelan saja 🌱</strong><p id="tipText">Tak harus menyelesaikan semuanya sekaligus.</p></div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <main class="main">
+      <header class="topbar"><div class="topbar-left"><button type="button" class="sidebar-toggle" id="sidebarToggle" aria-controls="sidebar" aria-expanded="true" aria-label="Buka/tutup menu navigasi"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg> Menu</button><span>Dasbor</span></div><span class="date" id="today"></span></header>
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">RUANG KECIL UNTUK HARI INI</p>
+          <h1 id="greeting">Halo, semangat ya! ✨</h1>
+          <p>Tak perlu sempurna. Cukup mulai dari satu hal dulu.</p>
+        </div>
+        <div class="streak-widget stage-0" data-streak>
+          <div class="flame-wrap">
+            <svg class="flame-svg" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="flameGrad" x1="0" y1="1" x2="0" y2="0"><stop class="f-stop-1" offset="0"/><stop class="f-stop-2" offset=".55"/><stop class="f-stop-3" offset="1"/></linearGradient><radialGradient id="flameCoreGrad" cx=".5" cy=".8" r=".55"><stop offset="0" stop-color="#fffbe8"/><stop offset=".55" stop-color="#fde68a"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient></defs><circle class="ember e1" cx="7" cy="13" r="1.1"/><circle class="ember e2" cx="17" cy="10" r=".9"/><circle class="ember e3" cx="18.5" cy="15" r=".8"/><circle class="ember e4" cx="5.5" cy="17" r=".8"/><circle class="ember e5" cx="15" cy="4" r=".6"/><path fill="url(#flameGrad)" d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/><g transform="translate(2.4 4.2) scale(.8)"><path class="flame-mid" fill="url(#flameGrad)" d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></g><path class="flame-core" fill="url(#flameCoreGrad)" d="M12 21c-2.8 0-5-2.2-5-5 0-3.4 3-4.6 5-9 2 4.4 5 5.6 5 9 0 2.8-2.2 5-5 5z"/></svg>
+          </div>
+          <div class="streak-info">
+            <strong><span data-streak-count>0</span> hari streak</strong>
+            <small data-streak-stage>Belum menyala</small>
+            <small data-streak-best>Terbaik: 0 hari</small>
+          </div>
+        </div>
+      </section>
+      <section class="stats">
+        <div class="stat-card"><span class="stat-icon purple"><svg class="icon" aria-hidden="true"><use href="#i-tasks"/></svg></span><div><strong id="taskCount">0</strong><small>Tugas hari ini</small></div></div>
+        <div class="stat-card"><span class="stat-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span><div><strong id="scheduleCount">0</strong><small>Jadwal tersimpan</small></div></div>
+        <div class="stat-card"><span class="stat-icon green"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><div><strong id="doneCount">0</strong><small>Tugas selesai</small></div></div>
+      </section>
+      <section class="card reminder-panel" id="reminderPanel">
+        <div class="card-heading"><h2>🔔 Pengingat</h2><button class="button button-light" id="enableNotifications" type="button" hidden>Aktifkan notifikasi browser</button></div>
+        <div id="reminderList"><p class="muted-text">Memuat pengingat...</p></div>
+      </section>
+      <div class="dashboard-grid">
+        <section class="card">
+          <div class="card-heading"><h2>Tugas saya</h2><a href="pages/tasks.html">Lihat semua →</a></div>
+          <div id="taskPreview" class="preview-list"></div>
+          <a class="button button-light" href="pages/tasks.html">+ Tambah / atur tugas</a>
+        </section>
+        <section class="card">
+          <div class="card-heading"><h2>Jadwal berikutnya</h2><a href="pages/schedule.html">Atur →</a></div>
+          <div id="schedulePreview" class="preview-list"></div>
+        </section>
+        <section class="card quick-card">
+          <h2>Catatan cepat</h2>
+          <p>Catat dulu, atur nanti.</p>
+          <textarea id="quickNote" placeholder="Tuliskan yang sedang kamu pikirkan..."></textarea>
+          <button id="saveQuickNote" class="button">Simpan catatan</button>
+          <p id="noteMessage" class="message"></p>
+        </section>
+        <section class="card focus-card">
+          <div><h2>Waktunya fokus?</h2><p>Mulai dengan sesi kecil.</p><a class="button" href="pages/focus.html">Buka Mode Fokus →</a></div>
+          <span class="focus-emoji">⏳</span>
+        </section>
+      </div>
+      <footer>FocusFlow • Dibuat untuk membantu aktivitas terasa lebih teratur.</footer>
+    </main>
+  </div>
+  <script src="js/auth-guard.js"></script><script src="js/sidebar.js"></script><script src="js/reminder.js"></script>
+  <script src="js/streak.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

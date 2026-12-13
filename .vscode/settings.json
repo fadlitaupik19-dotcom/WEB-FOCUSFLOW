@@ -1,0 +1,11 @@
+{
+    // Live Server (VS Code): sajikan folder public Laravel sebagai root,
+    // supaya tombol Go Live membuka aplikasi frontend dengan benar.
+    // Catatan: Live Server hanya menyajikan berkas statis (HTML/CSS/JS).
+    // Fitur yang membutuhkan backend/database (login, simpan data) hanya
+    // berjalan lewat server Laravel: php artisan serve (port 8000).
+    "liveServer.settings.root": "/laravel/public",
+    "liveServer.settings.file": "/frontend/index.html",
+    "liveServer.settings.port": 5500,
+    "liveServer.settings.wait": 100
+}
